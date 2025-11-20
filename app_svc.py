@@ -429,7 +429,7 @@ def main(args):
                  title="Seed Voice Conversion",
                  examples=examples,
                  cache_examples=False,
-                 ).launch(share=args.share,)
+                 ).launch(share=args.share,server_name="0.0.0.0", server_port=7860) 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
